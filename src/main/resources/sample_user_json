@@ -1,0 +1,142 @@
+[
+  {
+    "firstName": "Liam",
+    "lastName": "Wilson",
+    "username": "liam.wilson01",
+    "password": "Password@123",
+    "role": "user"
+  },
+  {
+    "firstName": "Emma",
+    "lastName": "Johnson",
+    "username": "emma.johnson22",
+    "password": "Secret#456",
+    "role": "admin"
+  },
+  {
+    "firstName": "Noah",
+    "lastName": "Smith",
+    "username": "noah_smith",
+    "password": "MyPass!789",
+    "role": "user"
+  },
+  {
+    "firstName": "Olivia",
+    "lastName": "Taylor",
+    "username": "olivia.taylor",
+    "password": "Welcome2024!",
+    "role": "manager"
+  },
+  {
+    "firstName": "Ethan",
+    "lastName": "Brown",
+    "username": "ethan.b",
+    "password": "Ethan@Pass1",
+    "role": "user"
+  },
+  {
+    "firstName": "Ava",
+    "lastName": "Lee",
+    "username": "ava.lee",
+    "password": "AvaLee!22",
+    "role": "admin"
+  },
+  {
+    "firstName": "Mason",
+    "lastName": "Clark",
+    "username": "mason.clark",
+    "password": "ClarkM@007",
+    "role": "user"
+  },
+  {
+    "firstName": "Sophia",
+    "lastName": "White",
+    "username": "sophia.white",
+    "password": "SophiaW123!",
+    "role": "user"
+  },
+  {
+    "firstName": "Logan",
+    "lastName": "Hall",
+    "username": "logan.h",
+    "password": "Logan#Hall98",
+    "role": "manager"
+  },
+  {
+    "firstName": "Isabella",
+    "lastName": "Young",
+    "username": "isabella.young",
+    "password": "IsaB@ella45",
+    "role": "user"
+  },
+  {
+    "firstName": "James",
+    "lastName": "King",
+    "username": "james.king",
+    "password": "King$1234",
+    "role": "admin"
+  },
+  {
+    "firstName": "Mia",
+    "lastName": "Scott",
+    "username": "mia.scott",
+    "password": "Mia2025!",
+    "role": "user"
+  },
+  {
+    "firstName": "Benjamin",
+    "lastName": "Green",
+    "username": "ben.green",
+    "password": "GreenB#88",
+    "role": "user"
+  },
+  {
+    "firstName": "Charlotte",
+    "lastName": "Adams",
+    "username": "char.adams",
+    "password": "Ch@rlotte1",
+    "role": "manager"
+  },
+  {
+    "firstName": "Henry",
+    "lastName": "Nelson",
+    "username": "henry.nelson",
+    "password": "HenryN99*",
+    "role": "user"
+  },
+  {
+    "firstName": "Amelia",
+    "lastName": "Baker",
+    "username": "amelia.b",
+    "password": "BakerAmelia@1",
+    "role": "admin"
+  },
+  {
+    "firstName": "Lucas",
+    "lastName": "Rivera",
+    "username": "lucas.r",
+    "password": "LucRiv2025!",
+    "role": "user"
+  },
+  {
+    "firstName": "Harper",
+    "lastName": "Campbell",
+    "username": "harper.camp",
+    "password": "Harper*78",
+    "role": "user"
+  },
+  {
+    "firstName": "Jack",
+    "lastName": "Mitchell",
+    "username": "jack.mitchell",
+    "password": "JackM1234!",
+    "role": "admin"
+  },
+  {
+    "firstName": "Evelyn",
+    "lastName": "Carter",
+    "username": "evelyn.c",
+    "password": "EvelynC@2",
+    "role": "user"
+  }
+]
